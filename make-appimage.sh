@@ -9,6 +9,7 @@ export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
 export ICON=https://raw.githubusercontent.com/classicimageviewer/ClassicImageViewer/refs/heads/main/install/usr/share/icons/hicolor/256x256/apps/civ.png
 export DESKTOP=https://raw.githubusercontent.com/classicimageviewer/ClassicImageViewer/refs/heads/main/install/usr/share/applications/classicimageviewer.desktop
+export USE_HOST_DRIVERS=1
 
 # Deploy dependencies
 quick-sharun ./AppDir/bin/civ
